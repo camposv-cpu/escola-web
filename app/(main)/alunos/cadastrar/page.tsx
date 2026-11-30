@@ -60,7 +60,7 @@ export default function CadastrarAluno() {
     }
 
 
-    async function salvarAlumo(evento: FrormEvent<HTMLFormElement>) {
+    async function salvarAlumo(evento: FormEvent<HTMLFormElement>) {
         evento.preventDafaut()
         setCarregando(true)
         try{
